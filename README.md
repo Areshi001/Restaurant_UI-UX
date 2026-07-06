@@ -1,70 +1,81 @@
-﻿# Komorebi Kitchen
+# Komorebi Kitchen
 
-A premium restaurant landing page for a fictional Japanese-fusion dining experience in Dhaka. Built as a UI/UX showcase with cinematic video backgrounds, smooth animations, and a warm, earthy design language.
+A premium restaurant landing page concept for a fictional Japanese-fusion dining experience in Dhaka. This repo is a focused frontend design piece built to communicate atmosphere, elegance, and brand tone through motion and layout.
 
-**Live Demo:** [restaurant-ui-ux-beta.vercel.app](https://restaurant-ui-ux-beta.vercel.app)
+**Live Demo:** [restaurant-ui-ux-beta.vercel.app](https://restaurant-ui-ux-beta.vercel.app)  
+**Status:** UI showcase  
+**Stack:** HTML, CSS, Google Fonts, embedded media  
+**Focus:** Brand presentation, landing-page polish, hospitality UI
 
----
+## Why this project
 
-## Features
+Restaurant websites often feel templated or visually flat. Komorebi Kitchen explores how video-led storytelling, warm typography, and careful spacing can make a single-page hospitality site feel premium and memorable.
 
-- **Cinematic Hero Section** — Full-screen video background with parallax overlay and elegant typography
-- **Animated Navigation** — Frosted-glass navbar with smooth scroll behavior
-- **Menu Showcase** — Video-strip menu section with hover effects and ambient food visuals
-- **Reservation CTA** — Prominent call-to-action with pill-style button
-- **Responsive Design** — Fully responsive layout optimized for mobile and desktop
-- **Custom Typography** — Cormorant Garamond (display), Noto Serif (serif), DM Sans (body)
-- **Warm Color Palette** — Cream, amber, brown, and muted earth tones inspired by Japanese aesthetics
-- **Video Backgrounds** — Embedded MP4 loops for ramen, steak, dumplings, tea pour, and more
+## Core capabilities
 
-## Tech Stack
+- Full-screen cinematic hero section
+- Frosted-glass navigation and smooth-scroll behavior
+- Video-led menu and ambience presentation
+- Responsive single-page layout with strong visual hierarchy
 
-| Technology | Purpose |
-|---|---|
-| HTML5 | Structure and semantic markup |
-| CSS3 | Custom properties, flexbox, grid, animations |
-| Google Fonts | Typography (Cormorant Garamond, DM Sans, Noto Serif) |
-| MP4 Video | Cinematic background loops |
+## Architecture list
 
-## Project Structure
+1. Entry layer
+   a. Main landing page in `index.html`  
+   b. Alternate page variant in `komorebi_kitchen.html`
+2. Media layer
+   a. Hero and menu background videos  
+   b. Supporting food imagery and ambience clips
+3. Presentation layer
+   a. Typography pairings for display, serif, and body text  
+   b. Warm palette, spacing, and glassmorphism-inspired surfaces
+4. Delivery layer
+   a. Static hosting on any HTML-friendly platform  
+   b. No build process required
 
+## Implementation diagram
+
+```mermaid
+flowchart LR
+    Visitor[Visitor] --> Hero[Hero Section]
+    Hero --> Nav[Animated Navigation]
+    Hero --> Menu[Menu Showcase]
+    Menu --> Media[Food Videos + Images]
+    Nav --> CTA[Reservation CTA]
+    Media --> Style[HTML + CSS Styling System]
+    CTA --> Style
+    Style --> Page[Responsive Landing Page]
 ```
+
+## Project structure
+
+```text
 Restaurant_UI-UX/
-├── index.html              # Main landing page
-├── komorebi_kitchen.html   # Alternate/backup page
-├── First_Video.mp4         # Hero section background video
-├── Menu_Loop.mp4           # Menu section ambient video
-├── Ramen.mp4               # Food showcase video
-├── Steak.mp4               # Food showcase video
-├── Dumpling.png            # Food photography
-├── Pancake.png             # Food photography
-├── Tea_Pour.mp4            # Tea preparation video
-└── Restaurant_close.mp4    # Closing/ambiance video
+├── index.html
+├── komorebi_kitchen.html
+├── First_Video.mp4
+├── Menu_Loop.mp4
+├── Ramen.mp4
+├── Steak.mp4
+├── Tea_Pour.mp4
+├── Dumpling.png
+├── Pancake.png
+└── Restaurant_close.mp4
 ```
 
-## Design Philosophy
+## Design goal
 
-The name *Komorebi* (木漏れ日) refers to the Japanese word for sunlight filtering through tree leaves — capturing the warm, intimate atmosphere the design aims to evoke.
+The project aims to evoke warmth, appetite, elegance, and a cinematic sense of place. The use of serif display type, earthy tones, and looping food imagery is deliberate: the page is trying to feel like an invitation, not a menu dump.
 
-- **Earth tones** create warmth and appetite appeal
-- **Video loops** replace static imagery for a living, breathing page
-- **Generous whitespace** and serif typography signal premium positioning
-- **Frosted-glass nav** provides modern glassmorphism without sacrificing readability
-
-## Local Development
-
-No build tools required — this is pure HTML/CSS:
+## Run locally
 
 ```bash
 npx serve .
-# or
-python -m http.server 8000
 ```
 
-## Deployment
+## What this demonstrates
 
-Deployed on Vercel. Any static hosting platform works (Netlify, GitHub Pages, Vercel).
-
-## License
-
-MIT
+- Frontend taste and presentation quality
+- Motion used to support brand storytelling
+- Strong hierarchy in a single-page layout
+- A portfolio-ready hospitality concept site
